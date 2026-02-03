@@ -1,0 +1,12 @@
+{
+    "photosynthesis": {
+        "prerequisites": [
+            "plants",
+            "sunlight"
+        ],
+        "next_concepts": [
+            "respiration",
+            "food_chain"
+        ]
+    }
+}

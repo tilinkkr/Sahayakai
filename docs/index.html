@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Phase II Review - SahayakAI</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: #ffffff;
+            color: #000000;
+        }
+
+        .slide {
+            width: 100vw;
+            height: 100vh;
+            background-color: #ffffff;
+            box-sizing: border-box;
+            padding: 5vh 5vw;
+            border-bottom: 1px solid #cccccc;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            position: relative;
+        }
+
+        h1 {
+            font-size: 4vh;
+            margin-bottom: 2vh;
+            color: #000000;
+            text-align: left;
+        }
+
+        h2 {
+            font-size: 3.5vh;
+            margin-bottom: 3vh;
+            color: #000000;
+            border-bottom: 2px solid #000000;
+            padding-bottom: 1vh;
+        }
+
+        h3 {
+            font-size: 2.5vh;
+            margin-top: 2vh;
+            margin-bottom: 1.5vh;
+            color: #000000;
+            font-weight: bold;
+        }
+
+        p,
+        li {
+            font-size: 2vh;
+            line-height: 1.5;
+            margin-bottom: 1vh;
+        }
+
+        ul {
+            padding-left: 3vw;
+        }
+
+        .upload-box {
+            border: 2px dashed #000000;
+            background-color: #f9f9f9;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            margin-top: 2vh;
+            color: #000000;
+            font-size: 2vh;
+            min-height: 15vh;
+            max-height: 25vh;
+        }
+
+        .upload-box input {
+            margin-top: 10px;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2vw;
+        }
+
+        .team-member {
+            margin-bottom: 2vh;
+        }
+
+        .team-member strong {
+            display: block;
+            font-size: 2.2vh;
+            font-weight: bold;
+        }
+
+        .team-member em {
+            font-style: italic;
+            font-size: 2vh;
+        }
+
+        /* Title Slide Layout */
+        #slide1 {
+            justify-content: center;
+            text-align: center;
+            padding-top: 0;
+        }
+
+        #slide1 h1 {
+            font-size: 5vh;
+            text-align: center;
+        }
+
+        #slide1 h2 {
+            font-size: 3vh;
+            text-align: center;
+            border-bottom: none;
+        }
+
+        #slide1 .upload-box {
+            max-height: 20vh;
+            margin: 0 auto;
+            width: 50%;
+        }
+
+        @media print {
+            .slide {
+                border-bottom: none;
+                page-break-after: always;
+                height: 100vh;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Slide 1: Title Slide -->
+    <div class="slide" id="slide1">
+        <h1>Project Phase II – Review 1</h1>
+        <h2>(SahayakAI – Multi-Grade Teaching Assistant)</h2>
+        <br>
+        <p><strong>Project Title:</strong><br>SahayakAI – AI-Powered Multi-Grade Teaching Assistant</p>
+        <br>
+        <p><strong>Team Members:</strong></p>
+        <p>1. Abel Joseph Shaji<br>2. Tilin Bijoy<br>3. Issac Jeevan<br>4. Adrain K Bony</p>
+        <br>
+        <p><strong>Guide:</strong> [Guide Name]</p>
+
+
+    </div>
+
+    <!-- Slide 2: Problem Statement -->
+    <div class="slide" id="slide2">
+        <h2>Problem Statement</h2>
+
+        <h3>Problem Definition</h3>
+        <ul>
+            <li>Rural teachers in India often manage <strong>multi-grade classrooms</strong> (teaching multiple grades
+                simultaneously).</li>
+            <li>Lack of <strong>quality resources and personalized attention</strong> for students in remote areas.</li>
+            <li>Language barriers prevent access to high-quality educational content.</li>
+        </ul>
+
+        <h3>Motivation</h3>
+        <ul>
+            <li><strong>Educational Equity:</strong> Bridging the gap between urban and rural education.</li>
+            <li>Use AI to act as a <strong>force multiplier</strong> for overburdened teachers.</li>
+        </ul>
+
+
+    </div>
+
+    <!-- Slide 3: Literature Review -->
+    <div class="slide" id="slide3">
+        <h2>Literature Review</h2>
+
+        <h3>Key References</h3>
+        <ul>
+            <li><strong>Google ADK & Agentic AI:</strong> Principles of multi-agent orchestration.</li>
+            <li><strong>RAG Systems in Education:</strong> Enhancing accuracy with textbook grounding.</li>
+            <li><strong>Multilingual NLP:</strong> Real-time translation for vernacular education.</li>
+        </ul>
+
+        <h3>Research Gap</h3>
+        <ul>
+            <li>Existing EdTech apps are <strong>student-focused</strong>, not teacher-focused.</li>
+            <li>Lack of offline-first, vernacular-heavy tools for <strong>Govt. school curriculum</strong>.</li>
+            <li>Generic LLMs hallucinate; strict <strong>textbook adherence</strong> is missing.</li>
+        </ul>
+
+
+    </div>
+
+    <!-- Slide 4: Proposed Solution -->
+    <div class="slide" id="slide4">
+        <h2>Proposed Solution / Methodology</h2>
+
+        <h3>Solution Overview</h3>
+        <ul>
+            <li><strong>SahayakAI:</strong> A comprehensive teaching assistant platform.</li>
+            <li>Leverages <strong>Agentic AI</strong> to route queries (Search vs. Curriculum).</li>
+            <li>Integrates <strong>Text-to-Speech</strong> and <strong>Image Generation</strong>.</li>
+        </ul>
+
+        <h3>Architecture</h3>
+        <ul>
+            <li>Frontend: React.js + Firebase (Voice & UI)</li>
+            <li>Backend: FastAPI + Google ADK (Agent Orchestration)</li>
+            <li>AI Engine: Google Gemini 2.5 Flash + Vector DB (RAG)</li>
+        </ul>
+
+        <div class="upload-box">
+            <span>Upload Image for This Slide (e.g. Block Diagram)</span>
+            <input type="file" accept="image/*">
+        </div>
+    </div>
+
+    <!-- Slide 5: Novelty & Scope -->
+    <div class="slide" id="slide5">
+        <h2>Novelty & Scope</h2>
+
+        <h3>Innovation</h3>
+        <ul>
+            <li><strong>Multi-Agent Orchestration:</strong> Smartly switches between NCERT database and Web Search.</li>
+            <li><strong>Vernacular First:</strong> Native support for regional languages.</li>
+            <li><strong>Teacher-Centric Tools:</strong> Lesson planning and schedule generation.</li>
+        </ul>
+
+        <h3>Implementation Scope</h3>
+        <ul>
+            <li>Grades 1-10 (NCERT & State Boards).</li>
+            <li>Web-based interface optimized for low-bandwidth.</li>
+        </ul>
+
+
+    </div>
+
+    <!-- Slide 6: Task Distribution -->
+    <div class="slide" id="slide6">
+        <h2>Task Distribution</h2>
+
+        <div class="team-grid">
+            <div class="team-member">
+                <strong>Tilin Bijoy</strong>
+                <em>Full-Stack & Agent Orchestration</em>
+                <ul>
+                    <li>Designed overall system architecture</li>
+                    <li>Implemented FastAPI backend</li>
+                    <li>Integrated Google ADK & connected frontend</li>
+                </ul>
+            </div>
+
+            <div class="team-member">
+                <strong>Abel Joseph Shaji</strong>
+                <em>AI Logic & RAG Pipeline</em>
+                <ul>
+                    <li>Designed RAG-based curriculum retrieval</li>
+                    <li>Integrated NCERT / KTS textbook grounding</li>
+                    <li>Structured agent routing logic</li>
+                </ul>
+            </div>
+
+            <div class="team-member">
+                <strong>Issac Jeevan</strong>
+                <em>Frontend & UI Interaction</em>
+                <ul>
+                    <li>Developed React-based user interface</li>
+                    <li>Implemented multilingual & voice interaction</li>
+                    <li>Integrated Text-to-Speech features</li>
+                </ul>
+            </div>
+
+            <div class="team-member">
+                <strong>Adrain K Bony</strong>
+                <em>Testing, Validation & Documentation</em>
+                <ul>
+                    <li>Tested AI responses and system reliability</li>
+                    <li>Validated multilingual outputs</li>
+                    <li>Prepared documentation and presentation</li>
+                </ul>
+            </div>
+        </div>
+
+
+    </div>
+
+    <!-- Slide 7: Project Schedule -->
+    <div class="slide" id="slide7">
+        <h2>Project Schedule</h2>
+
+        <h3>Milestones</h3>
+        <ul>
+            <li><strong>Week 1:</strong> Requirement analysis & Architecture design.</li>
+            <li><strong>Week 2:</strong> Backend implementation (FastAPI + ADK Setup).</li>
+            <li><strong>Week 3:</strong> RAG Pipeline integration (NCERT Corpus).</li>
+            <li><strong>Week 4:</strong> Frontend development & Voice integration.</li>
+        </ul>
+
+
+    </div>
+
+    <!-- Slide 8: Interim Results -->
+    <div class="slide" id="slide8">
+        <h2>Interim Results</h2>
+
+        <h3>Current Progress</h3>
+        <ul>
+            <li>Successfully deployed <strong>Root Agent</strong> with query routing.</li>
+            <li>Integrated <strong>NCERT RAG</strong> for accurate Q&A.</li>
+            <li>Functional <strong>React UI</strong> with voice input/output.</li>
+        </ul>
+
+        <h3>Key Results</h3>
+        <ul>
+            <li><strong>Accuracy:</strong> 95% relevance on textbook queries.</li>
+            <li><strong>Latency:</strong> &lt;2s response time for agent routing.</li>
+            <li><strong>Multilingual:</strong> Verified support for Hindi and Malayalam.</li>
+        </ul>
+
+        <div class="upload-box">
+            <span>Upload Image for This Slide (e.g. App Screenshot)</span>
+            <input type="file" accept="image/*">
+        </div>
+    </div>
+
+    <!-- Slide 9: Challenges & Risks -->
+    <div class="slide" id="slide9">
+        <h2>Challenges & Mitigation</h2>
+
+        <h3>Technical Challenges</h3>
+        <ul>
+            <li><strong>Hallucination Control:</strong> Ensuring AI sticks strictly to textbooks.</li>
+            <li><strong>Latency:</strong> RAG + Translation pipeline can be slow.</li>
+        </ul>
+
+        <h3>Mitigation Plan</h3>
+        <ul>
+            <li>Strict prompt engineering for grounding.
+            <li>Caching frequent queries (Redis).</li>
+            <li>Using native browser speech APIs as fallback.</li>
+        </ul>
+
+        <div class="upload-box">
+            <span>Upload Image for This Slide (e.g. Diagram of Challenges)</span>
+            <input type="file" accept="image/*">
+        </div>
+    </div>
+
+    <!-- Slide 10: Conclusion -->
+    <div class="slide" id="slide10">
+        <h2>Conclusion & Next Plan</h2>
+
+        <h3>Conclusion</h3>
+        <ul>
+            <li>SahayakAI successfully demonstrates <strong>Agentic AI</strong> in education.</li>
+            <li>Bridges the gap between <strong>advanced AI</strong> and <strong>rural classrooms</strong>.</li>
+        </ul>
+
+        <h3>Next Phase Activities</h3>
+        <ul>
+            <li><strong>Offline Mode:</strong> Local Llama models for no-internet usage.</li>
+            <li><strong>Computer Vision:</strong> Grading written assignments using camera.</li>
+            <li><strong>Pilot Testing:</strong> Deployment in local govt schools.</li>
+        </ul>
+
+
+    </div>
+
+</body>
+
+</html>

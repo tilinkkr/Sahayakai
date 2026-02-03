@@ -1,0 +1,296 @@
+{
+  "$comment": "Sahayak AI Canonical Output Contracts - Sprint 1",
+  "definitions": {
+    "meta": {
+      "type": "object",
+      "required": [
+        "version",
+        "model",
+        "timestamp_generated",
+        "latency_ms"
+      ],
+      "properties": {
+        "version": {
+          "type": "string",
+          "const": "1.0.0"
+        },
+        "model": {
+          "type": "string"
+        },
+        "timestamp_generated": {
+          "type": "string",
+          "format": "iso8601"
+        },
+        "latency_ms": {
+          "type": "integer"
+        }
+      }
+    }
+  },
+  "schemas": {
+    "chat": {
+      "$id": "schema:chat",
+      "type": "object",
+      "required": [
+        "type",
+        "data",
+        "meta"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "const": "chat"
+        },
+        "data": {
+          "type": "object",
+          "required": [
+            "message_id",
+            "role",
+            "content",
+            "timestamp"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "message_id": {
+              "type": "string"
+            },
+            "role": {
+              "type": "string",
+              "enum": [
+                "user",
+                "assistant",
+                "system"
+              ]
+            },
+            "content": {
+              "type": "string"
+            },
+            "timestamp": {
+              "type": "string",
+              "format": "iso8601"
+            }
+          }
+        },
+        "meta": {
+          "$ref": "#/definitions/meta"
+        }
+      }
+    },
+    "concept": {
+      "$id": "schema:concept",
+      "type": "object",
+      "required": [
+        "type",
+        "data",
+        "meta"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "const": "concept"
+        },
+        "data": {
+          "type": "object",
+          "required": [
+            "concept_name",
+            "grade_level",
+            "subject",
+            "summary",
+            "key_points",
+            "real_world_application",
+            "analogy"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "concept_name": {
+              "type": "string"
+            },
+            "grade_level": {
+              "type": "integer"
+            },
+            "subject": {
+              "type": "string"
+            },
+            "summary": {
+              "type": "string"
+            },
+            "key_points": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "real_world_application": {
+              "type": "string"
+            },
+            "analogy": {
+              "type": "string"
+            }
+          }
+        },
+        "meta": {
+          "$ref": "#/definitions/meta"
+        }
+      }
+    },
+    "lesson_plan": {
+      "$id": "schema:lesson_plan",
+      "type": "object",
+      "required": [
+        "type",
+        "data",
+        "meta"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "const": "lesson_plan"
+        },
+        "data": {
+          "type": "object",
+          "required": [
+            "topic",
+            "grade_level",
+            "subject",
+            "duration_minutes",
+            "objectives",
+            "materials",
+            "schedule"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "topic": {
+              "type": "string"
+            },
+            "grade_level": {
+              "type": "integer"
+            },
+            "subject": {
+              "type": "string"
+            },
+            "duration_minutes": {
+              "type": "integer"
+            },
+            "objectives": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "materials": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "schedule": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "section_title",
+                  "duration_minutes",
+                  "activity_description",
+                  "teacher_notes"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "section_title": {
+                    "type": "string"
+                  },
+                  "duration_minutes": {
+                    "type": "integer"
+                  },
+                  "activity_description": {
+                    "type": "string"
+                  },
+                  "teacher_notes": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "meta": {
+          "$ref": "#/definitions/meta"
+        }
+      }
+    },
+    "quiz": {
+      "$id": "schema:quiz",
+      "type": "object",
+      "required": [
+        "type",
+        "data",
+        "meta"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "const": "quiz"
+        },
+        "data": {
+          "type": "object",
+          "required": [
+            "title",
+            "grade_level",
+            "subject",
+            "questions"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "title": {
+              "type": "string"
+            },
+            "grade_level": {
+              "type": "integer"
+            },
+            "subject": {
+              "type": "string"
+            },
+            "questions": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "id",
+                  "question_text",
+                  "options",
+                  "correct_option_index",
+                  "explanation"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "id": {
+                    "type": "string"
+                  },
+                  "question_text": {
+                    "type": "string"
+                  },
+                  "options": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    },
+                    "minItems": 4,
+                    "maxItems": 4
+                  },
+                  "correct_option_index": {
+                    "type": "integer"
+                  },
+                  "explanation": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "meta": {
+          "$ref": "#/definitions/meta"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+    "concepts": [
+        {
+            "id": "sorting_materials",
+            "name": "Sorting of Materials",
+            "grade": 6,
+            "difficulty": "easy",
+            "exam_weight": "medium",
+            "keywords": [
+                "classification",
+                "properties",
+                "materials"
+            ]
+        }
+    ]
+}

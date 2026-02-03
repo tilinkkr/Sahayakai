@@ -1,0 +1,64 @@
+{
+    "logs": [
+        {
+            "timestamp": "2026-02-03T14:02:48.517088",
+            "user_id": "test_user",
+            "query": "Hello",
+            "response_preview": "Hello! I'm Sahayak, your expert educational AI assistant and friendly mentor. It's a pleasure to con...",
+            "metadata": {
+                "language": "en",
+                "grade": "unknown",
+                "intent": "chat",
+                "source": "chat_stream"
+            }
+        },
+        {
+            "timestamp": "2026-02-03T14:05:10.857943",
+            "user_id": "test_user",
+            "query": "Hello",
+            "response_preview": "Hello there! I'm Sahayak, your AI educational assistant and mentor. It's a pleasure to connect with ...",
+            "metadata": {
+                "language": "en",
+                "grade": "unknown",
+                "intent": "chat",
+                "source": "chat_stream"
+            }
+        },
+        {
+            "timestamp": "2026-02-03T14:06:57.217067",
+            "user_id": "test_user",
+            "query": "Hello",
+            "response_preview": "Hello there! It's a pleasure to connect with you. As Sahayak, your expert educational AI assistant a...",
+            "metadata": {
+                "language": "en",
+                "grade": "unknown",
+                "intent": "chat",
+                "source": "chat_stream"
+            }
+        },
+        {
+            "timestamp": "2026-02-03T14:09:18.794658",
+            "user_id": "test_user",
+            "query": "Hello",
+            "response_preview": "Hello there! It's a pleasure to connect with you. How may I assist you today, esteemed teacher? I'm ...",
+            "metadata": {
+                "language": "en",
+                "grade": "unknown",
+                "intent": "chat",
+                "source": "chat_stream"
+            }
+        },
+        {
+            "timestamp": "2026-02-03T14:11:57.085418",
+            "user_id": "test_user",
+            "query": "Hello",
+            "response_preview": "Hello there! I'm Sahayak, your friendly educational AI assistant and mentor. It's a pleasure to conn...",
+            "metadata": {
+                "language": "en",
+                "grade": "unknown",
+                "intent": "chat",
+                "source": "chat_stream"
+            }
+        }
+    ]
+}
